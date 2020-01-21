@@ -30,7 +30,7 @@ Wird ein Iterationsschritt nicht akzeptiert, so wird gebacktrackt, d. h. die Sch
 
 **setConTol** Constraint-Toleranz
 
-Auch bei einer starken Verkleinerung dieses Wertes entfernte sich in unseren Tests das System während der Optimierung vom Constraint. Bei einer Vergrößerung wurden die Abweichungen allerdings noch stärker.
+Dieser Wert ist nur dafür relevant, zu überprüfen, ob die Startstruktur den \textit{Constraint} erfüllt. Während der Optimierung wird er nicht verwendet.
 
 **setMeritFcn** Merit-Funktion
 
